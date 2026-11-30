@@ -1,0 +1,29 @@
+[project]
+name = "llm-finetuning-and-evaluation"
+version = "0.1.0"
+description = "Intent classification on CLINC150 from TF-IDF to LoRA-tuned LLMs, and a small LLM evaluated on four benchmarks."
+readme = "README.md"
+requires-python = "==3.11.*"
+# Pinned to the versions that produced the saved notebook outputs.
+dependencies = [
+    "torch==2.9.0",
+    "transformers==4.57.3",
+    "datasets==4.5.0",
+    "huggingface-hub==0.36.0",
+    "scikit-learn==1.7.2",
+    "numpy==2.2.6",
+    "pandas==2.3.3",
+    "scipy==1.16.3",
+    "matplotlib==3.10.7",
+    "tqdm==4.67.1",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab",
+    "ipywidgets",
+    "nbconvert",
+]
+
+[tool.uv]
+package = false
