@@ -51,10 +51,6 @@ Run Labs 1 to 4 in order: each reads the splits and predictions of the earlier l
 
 The CLINC150 splits, per-example predictions, LoRA adapters and benchmark data are not committed: the notebooks regenerate or download them. The results are in the saved notebook outputs and in the summary files in `artifacts/` and `Lab_5/evaluation_outputs/`.
 
-## Related
-
-[SciFact claim verification](https://github.com/MartaTeo/Advanced_LLMs_Project-FineTuning_Qwen) (group project, in progress): LoRA fine-tuning of Qwen2.5-0.5B to check scientific claims against evidence from research abstracts.
-
 ---
 
 These labs were done for the Advanced LLMs course of the Master in AI & Society at PSL (2026–27). The course's lab briefs and starter notebooks are not included.
